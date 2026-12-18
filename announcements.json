@@ -1,0 +1,11 @@
+{
+  "enabled": false,
+  "id": "notice-2026-01",
+  "type": "news",
+  "title": "DAR OTT Live Notice",
+  "message": "Set enabled to true and edit title, message, or type (news, maintenance, change, update) to broadcast to all app users.",
+  "actionTab": "SPORTS",
+  "pushNotification": true,
+  "dismissible": true,
+  "updatedAt": "2026-12-17T00:00:00Z"
+}
