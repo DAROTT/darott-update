@@ -1,13 +1,13 @@
 {
-  "versionCode": 50,
-  "versionName": "1.0.50",
-  "tagName": "v1.0.50",
-  "buildNumber": 50,
-  "releaseName": "DAR OTT v1.0.50 (Build #50)",
-  "releaseNotes": "Automated release Build #50 hosted on DAROTT/darott-update",
+  "versionCode": 55,
+  "versionName": "1.0.55",
+  "tagName": "v1.0.55",
+  "buildNumber": 55,
+  "releaseName": "DAR OTT v1.0.55 (Build #55)",
+  "releaseNotes": "Automated release Build #55 hosted on DAROTT/darott-update",
   "downloadUrl": "https://github.com/DAROTT/darott-update/releases/latest/download/DAR-OTT-Latest.apk",
-  "tagDownloadUrl": "https://github.com/DAROTT/darott-update/releases/download/v1.0.50/DAR-OTT-Latest.apk",
-  "apkSize": 25999141,
-  "publishedAt": "2026-12-19",
+  "tagDownloadUrl": "https://github.com/DAROTT/darott-update/releases/download/v1.0.55/DAR-OTT-Latest.apk",
+  "apkSize": 25999117,
+  "publishedAt": "2026-12-20",
   "repo": "DAROTT/darott-update"
 }
